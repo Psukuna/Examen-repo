@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos Online de Programacion para Jovenes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CodeJoven</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#metodologia">Metodología</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://picsum.photos/1200/600?random=1" alt="Estudiantes programando">
+                    <div class="carousel-caption">
+                        <h1>Aprende a programar desde cero</h1>
+                        <p>Clases en vivo con mentores expertos</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/1200/600?random=2" alt="Interfaz de plataforma">
+                    <div class="carousel-caption">
+                        <h1>Plataforma interactiva</h1>
+                        <p>Acceso 24/7 a materiales y proyectos</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/1200/600?random=3" alt="Proyectos realizados">
+                    <div class="carousel-caption">
+                        <h1>Proyectos reales</h1>
+                        <p>Desarrolla tu portafolio mientras aprendes</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev">&#10094;</button>
+            <button class="carousel-control next">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="metodologia" class="half-panel description">
+        <div class="container">
+            <h2>Aprende a programar con mentores en vivo y proyectos reales</h2>
+            <p>Nuestros cursos estan disenados especificamente para jovenes entre 12 y 25 anos. Ofrecemos:</p>
+            <ul>
+                <li>Clases en vivo con instructores expertos</li>
+                <li>Proyectos practicos desde el primer dia</li>
+                <li>Grupos reducidos para atencion personalizada</li>
+                <li>Flexibilidad de horarios</li>
+                <li>Certificacion al completar cada nivel</li>
+            </ul>
+            <p>No necesitas experiencia previa, solo ganas de aprender y crear.</p>
+        </div>
+    </section>
+
+    <section id="contacto" class="half-panel form-section">
+        <div class="container">
+            <h2>Registrate para una clase de prueba gratuita</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Teléfono (opcional)">
+                </div>
+                <div class="form-group">
+                    <select id="age" name="age" required>
+                        <option value="" disabled selected>Selecciona tu edad</option>
+                        <option value="12-14">12-14 anos</option>
+                        <option value="15-18">15-18 anos</option>
+                        <option value="16-25">16-25 anos</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="¿Qué te gustaría aprender?" rows="3"></textarea>
+                </div>
+                <button type="submit">Enviar solicitud</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="testimonios" class="testimonials">
+        <h2>Nuestros estudiantes dicen</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <img src="https://picsum.photos/150/150?random=4" alt="Estudiante 1">
+                <p>Gracias a este curso pude aprender un poco mas rapido de lo normal</p>
+                <h4>María Guzman 25 anos</h4>
+            </div>
+            <div class="testimonial">
+                <img src="https://picsum.photos/150/150?random=5" alt="Estudiante 2">
+                <p>Tambien implementamos cosas que miramos en la clase de Desarrollo de Portales Web 1</p>
+                <h4>Carlos Montez 20 anos</h4>
+            </div>
+            <div class="testimonial">
+                <img src="https://picsum.photos/150/150?random=6" alt="Estudiante 3">
+                <p>Esta vez con la ayuda de las clases en vivo es practica la plataforma tipo Open English</p>
+                <h4>Anyelo Rivera 21 anos</h4>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CodeJoven</h3>
+                <p>Cursos online de programacion para jovenes de 12 a 25 anos.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>pablocalix15@gmail.com</p>
+                <p>+504 9430-5460</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CodeJoven. Todos los derechos reservados a PabloCalix.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
